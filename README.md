@@ -2,9 +2,9 @@
 
 DriveBox 是一款 Android 文件管理工具，可在手机与移动硬盘、U 盘、SD 卡之间双向传输文件。设备需要先被 Android 识别并挂载。
 
-**[下载 DriveBox 0.19.1 APK](https://github.com/zhizhanghe/DriveBox/releases/download/v0.19.1/DriveBox-0.19.1.apk)**　·　[版本说明](https://github.com/zhizhanghe/DriveBox/releases/tag/v0.19.1)　·　[SHA-256 校验文件](https://github.com/zhizhanghe/DriveBox/releases/download/v0.19.1/DriveBox-0.19.1.apk.sha256)
+**[下载 DriveBox 0.19.2 APK](https://github.com/zhizhanghe/DriveBox/releases/download/v0.19.2/DriveBox-0.19.2.apk)**　·　[版本说明](https://github.com/zhizhanghe/DriveBox/releases/tag/v0.19.2)　·　[SHA-256 校验文件](https://github.com/zhizhanghe/DriveBox/releases/download/v0.19.2/DriveBox-0.19.2.apk.sha256)
 
-适用于 Android 8.0 及更高版本。APK 大小约 431 KiB。此仓库用于分发安装包和使用说明，应用源码未公开。
+适用于 Android 8.0 及更高版本。APK 大小约 439 KiB。此仓库用于分发安装包和使用说明，应用源码未公开。
 
 ![DriveBox 四个主页面的浅色与深色模式对比](screenshots/DriveBox-0.17.8-modes.png)
 
@@ -18,7 +18,7 @@ DriveBox 是一款 Android 文件管理工具，可在手机与移动硬盘、U 
 4. 打开 **备份**，勾选手机中的文件，确认下方的目标位置后开始导入。反向复制时，在 **文件** 页长按外部设备上的文件，点 **更多 → 导出**，再选择手机上的保存位置。也可以点 **分享** 发送给其他应用。
 5. 等待传输和校验结束后，点 **安全弹出**。应用会向系统请求卸载。若提示尚未确认卸载，请点「前往系统存储」，在对应设备上点「弹出」，确认卸载完成后再拔线。
 
-已安装使用相同签名的 0.17.8、0.18.0、0.18.1 或 0.19.0 版时，可直接覆盖升级。卸载应用可能清除本机的标签、授权和偏好记录。
+已安装使用相同签名的 0.17.8、0.18.0、0.18.1、0.19.0 或 0.19.1 版时，可直接覆盖升级。卸载应用可能清除本机的标签、授权和偏好记录。
 
 ## 检查更新
 
@@ -51,6 +51,8 @@ DriveBox 是一款 Android 文件管理工具，可在手机与移动硬盘、U 
 
 启用后点 **检测助手**，可只读检查服务通信、外接卷匹配和目录授权范围。此检查不会尝试删除、卸载或读写文件，检查通过也无法保证手机允许卸载或删除。
 
+- **检测助手** 优先核对系统卷对象，必要时读取公共卷或全部卷列表。若出现绑定标识不符或多个同标识的盘，请只连接目标盘，刷新后再试。无法唯一匹配时，助手会停止操作。
+- **文件 → 存储目录管理 → 全部** 可查看已识别的 Android 和 Windows 系统目录。「检查 Windows 系统目录」只检查回收站和卷信息目录是否存在。若系统未列出目录或限制访问，检查仍可能无法确认。两者都不参与清理。
 - **安全弹出** 会先请求系统卸载已绑定的可移动卷。未确认卸载时会显示提示和可用的处理入口。请等待系统确认后再拔线。如果手机拒绝请求且通知助手也无法处理，仍需在系统存储中操作。
 - **读取 SMART** 前请只连接一个外接盘，关闭其他应用的读写。普通读取遇到接口占用时，助手会尝试临时卸载，确认后再尝试独占，结束时请求重新挂载。若系统关闭 USB、重新识别设备或拒绝操作，可能需要手动重新连接。DriveBox 正在传输时不会执行检测。
 - **清理目录** 需要整盘可写授权和清单确认。助手会复查 Movies、Music、Pictures、Android。只处理空目录、空的 Android/data、obb、media 子目录以及可验证的系统缩略图标记和空白 .nomedia。发现其他文件或无法核实内容时保留目录。部分系统会立即重建默认目录。
@@ -75,13 +77,13 @@ DriveBox 是一款 Android 文件管理工具，可在手机与移动硬盘、U 
 下载后可在 Windows PowerShell 中执行以下命令，并将结果与下方数值或发行页的校验文件对照。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\DriveBox-0.19.1.apk
+Get-FileHash -Algorithm SHA256 -LiteralPath .\DriveBox-0.19.2.apk
 ```
 
 | 属性 | 值 |
 | --- | --- |
 | 包名 | `com.drivebox` |
-| 版本 | `0.19.1`（22） |
-| APK 字节数 | `441024` |
-| SHA-256 | `93adee6a4f1d3a7ae263c35722bf06076cf939aa0a4647d1f57f2e37aca017a7` |
+| 版本 | `0.19.2`（23） |
+| APK 字节数 | `449216` |
+| SHA-256 | `da23c3b82c270ec164a02eb6167c64e5e1ae3e089ac3b2d47db15b92ae231665` |
 
