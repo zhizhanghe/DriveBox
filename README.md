@@ -2,9 +2,9 @@
 
 DriveBox 是一款 Android 文件管理工具，可在手机与移动硬盘、U 盘、SD 卡之间双向传输文件。设备需要先被 Android 识别并挂载。
 
-**[下载 DriveBox 0.20.9 APK](https://github.com/zhizhanghe/DriveBox/releases/download/v0.20.9/DriveBox-0.20.9.apk)**　·　[版本说明](https://github.com/zhizhanghe/DriveBox/releases/tag/v0.20.9)　·　[SHA-256 校验文件](https://github.com/zhizhanghe/DriveBox/releases/download/v0.20.9/DriveBox-0.20.9.apk.sha256)
+**[下载 DriveBox 0.20.10 APK](https://github.com/zhizhanghe/DriveBox/releases/download/v0.20.10/DriveBox-0.20.10.apk)**　·　[版本说明](https://github.com/zhizhanghe/DriveBox/releases/tag/v0.20.10)　·　[SHA-256 校验文件](https://github.com/zhizhanghe/DriveBox/releases/download/v0.20.10/DriveBox-0.20.10.apk.sha256)
 
-适用于 Android 8.0 及更高版本。APK 大小约 467 KiB。此仓库用于分发安装包和使用说明，应用源码未公开。
+适用于 Android 8.0 及更高版本。APK 大小约 471 KiB。此仓库用于分发安装包和使用说明，应用源码未公开。
 
 ![DriveBox 四个主页面的浅色与深色模式对比](screenshots/DriveBox-0.17.8-modes.png)
 
@@ -18,7 +18,7 @@ DriveBox 是一款 Android 文件管理工具，可在手机与移动硬盘、U 
 4. 打开 **备份**，勾选手机中的文件，确认下方的目标位置后开始导入。反向复制时，在 **文件** 页长按外部设备上的文件，点 **更多 → 导出**，再选择手机上的保存位置。也可以点 **分享** 发送给其他应用。
 5. 等待传输和校验结束后，点 **安全弹出**。应用会向系统请求卸载。若提示尚未确认卸载，请点「前往系统存储」，在对应设备上点「弹出」，确认卸载完成后再拔线。
 
-已安装使用相同签名的 0.17.8、0.18.0、0.18.1、0.19.0、0.19.1 或 0.19.2 版时，可直接覆盖升级。卸载应用可能清除本机的标签、授权和偏好记录。
+已安装使用相同签名的 0.17.8、0.18.0、0.18.1、0.19.0、0.19.1、0.19.2 或 0.20.9 版时，可直接覆盖升级。卸载应用可能清除本机的标签、授权和偏好记录。
 
 ## 检查更新
 
@@ -37,7 +37,7 @@ DriveBox 是一款 Android 文件管理工具，可在手机与移动硬盘、U 
 | 备份 | 选择手机文件或文件夹，指定导入位置，检查重复文件并选择写入校验方式 |
 | 传输 | 查看每项进度，暂停或继续传输，单独重传已取消的项目 |
 
-顶部搜索图标右侧的月亮和太阳按钮可切换亮暗模式。快捷切换会进入手动模式，并保留已设置的自动规则。若要恢复自动切换，请前往 **设置 → 显示选项 → 外观显示 → 夜间模式 → 自动**。
+点首页右上角的四格图标，在 **组件排列** 中选择 **双列**，再点 **完成**。原三列布局会自动切换为双列。顶部搜索图标右侧的月亮和太阳按钮可切换亮暗模式。快捷切换会进入手动模式，并保留已设置的自动规则。若要恢复自动切换，请前往 **设置 → 显示选项 → 外观显示 → 夜间模式 → 自动**。
 
 ## 查看和清除检测记录
 
@@ -77,13 +77,13 @@ DriveBox 是一款 Android 文件管理工具，可在手机与移动硬盘、U 
 下载后可在 Windows PowerShell 中执行以下命令，并将结果与下方数值或发行页的校验文件对照。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\DriveBox-0.20.9.apk
+Get-FileHash -Algorithm SHA256 -LiteralPath .\DriveBox-0.20.10.apk
 ```
 
 | 属性 | 值 |
 | --- | --- |
 | 包名 | `com.drivebox` |
-| 版本 | `0.20.9`（24） |
-| APK 字节数 | `477954` |
-| SHA-256 | `345e48b706d7c013b09edd7aa3d07dc0731f262e51a0e8f2430eb7647375e2f1` |
+| 版本 | `0.20.10`（25） |
+| APK 字节数 | `482175` |
+| SHA-256 | `baf01b1e2cfd7e3656297bc1e9f0bf36111e428002460b2b0bdfcde6e2831841` |
 
